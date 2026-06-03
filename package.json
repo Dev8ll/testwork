@@ -1,0 +1,11 @@
+{
+  "name": "stroy-app",
+  "version": "1.0.0",
+  "description": "Консольное приложение для формирования заявок на строительные материалы",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["строительство", "заявки", "материалы"],
+  "license": "MIT"
+}
